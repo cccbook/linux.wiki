@@ -4,6 +4,8 @@
 
 * http://kevinchen.synology.me/TechnicalDocuments/About_Linux/Fread_eazyvim.html
 
+Fred Chien: 
+
 Vim 其實沒這麼難呀，新手只要學會幾招，就基本上可以丟掉其他 IDE 了。一開始就把 Vim 講太難，根本只是高手耍帥而已，初學者可以不用鳥呀。
 
 1. 只要沒事就按 Esc，讓他離開編輯模式，就可以輸入指令。若想進入編輯模式就按一下 i ，就可以開始編輯及插入文字。
