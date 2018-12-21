@@ -22,6 +22,10 @@ Vim 其實沒這麼難呀，新手只要學會幾招，就基本上可以丟掉�
 
 ## Cut and paste:
 
+開頭按 v, 結尾按 d (剪下) 或 y (複製)
+
+最後按 p 貼上！
+
 1. Position the cursor where you want to begin cutting.
 2. Press v to select characters (or uppercase V to select whole lines).
 3. Move the cursor to the end of what you want to cut.
