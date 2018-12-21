@@ -1,0 +1,10 @@
+# vim 編輯器使用
+
+## Cut and paste:
+
+1. Position the cursor where you want to begin cutting.
+2. Press v to select characters (or uppercase V to select whole lines).
+3. Move the cursor to the end of what you want to cut.
+4. Press d to cut (or y to copy).
+5. Move to where you would like to paste.
+6. Press P to paste before the cursor, or p to paste after.
