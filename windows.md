@@ -12,6 +12,8 @@
 
 ## MSYS
 
+MSYS 的進入目錄 home 在 C:\msys64\home\user
+
 在 MSYS 中使用 cd /c 就會切到 c 磁碟 ....
 
 ```
