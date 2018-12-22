@@ -8,6 +8,16 @@
     * https://blog.gtwang.org/windows/how-to-get-ubuntu-and-bash-running-on-windows-10/
 4. 安裝虛擬機 (VirtualBox, VMWare, Docker Machine, ...)
 
+## MSYS
+
+在 MSYS 中使用 cd /c 就會切到 c 磁碟 ....
+
+```
+user@DESKTOP-96FRN6B MSYS ~
+$ cd /d
+user@DESKTOP-96FRN6B MSYS /d
+```
+
 
 ## 嵌入式
 
