@@ -7,6 +7,7 @@
 3. Ubuntu Linux in Windows
     * https://blog.gtwang.org/windows/how-to-get-ubuntu-and-bash-running-on-windows-10/
 4. 安裝虛擬機 (VirtualBox, VMWare, Docker Machine, ...)
+    * Docker Machine 需要 Microsoft Windows 10 Professional or Enterprise 才行， Home Edition 不行！ 
 
 ## MSYS
 
