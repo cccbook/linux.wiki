@@ -16,8 +16,33 @@
 user@DESKTOP-96FRN6B MSYS ~
 $ cd /d
 user@DESKTOP-96FRN6B MSYS /d
-```
+...
+user@DESKTOP-96FRN6B MSYS /d/ccc/book/sp/code/c
+$ cd 10-thread/
 
+user@DESKTOP-96FRN6B MSYS /d/ccc/book/sp/code/c/10-thread
+$ ls
+deadlock.c  georgeMary.c  mutex1.c  norace.c  race.c  README.md  webserver.c
+
+user@DESKTOP-96FRN6B MSYS /d/ccc/book/sp/code/c/10-thread
+$ gcc georgeMary.c -o georgeMary
+
+
+user@DESKTOP-96FRN6B MSYS /d/ccc/book/sp/code/c/10-thread
+$
+
+user@DESKTOP-96FRN6B MSYS /d/ccc/book/sp/code/c/10-thread
+$ ./georgeMary
+George
+Mary
+----------------
+George
+----------------
+----------------
+George
+Mary
+
+```
 
 ## 嵌入式
 
