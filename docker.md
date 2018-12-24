@@ -18,5 +18,5 @@ dc2393700ec1        node:carbon         "/bin/bash"         8 minutes ago       
 02847d7babe8        ubuntu:latest       "/bin/bash"         12 months ago       Exited (255) 12 months ago                       agitated_yonath
 
 
-docker commit dc2393 node/riscv  將該執行儲存 ...
+$ docker commit dc2393 node/riscv  將該執行儲存 ...
 ```
