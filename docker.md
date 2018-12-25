@@ -9,7 +9,16 @@ $ sudo apt-get install docker.io
 $ service docker status
 $ sudo usermod -aG docker <username> // 然後登出後再重新登入 （如果是系統管理員帳號就不用做）
 $ docker version
+$ docker search ubuntu
+$ docker pull ubuntu
+$ docker images
+```
 
+## 執行
+
+```
+$ docker run ubuntu /bin/echo 'Hello world'
+$ docker run -i -t ubuntu
 ```
 
 
