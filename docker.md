@@ -2,6 +2,20 @@
 
 * 參考： [Ubuntu Linux 安裝 Docker 步驟與使用教學](https://blog.gtwang.org/virtualization/ubuntu-linux-install-docker-tutorial/)
 
+## 安裝
+
+```
+$ sudo apt-get install docker.io
+$ service docker status
+$ sudo usermod -aG docker <username> // 然後登出後再重新登入 （如果是系統管理員帳號就不用做）
+$ docker version
+
+```
+
+
+## 使用
+
+
 ```
 $ docker run -t -i node/riscv /bin/bash
 .. 進入 docker 操作 ...
