@@ -1,4 +1,4 @@
-# Linux 學習筆記
+# Linux 程式人筆記
 
 * [Vim](vim)
 * [Screen](screen)
