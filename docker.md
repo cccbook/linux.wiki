@@ -1,6 +1,8 @@
 # docker 
 
 * 參考： [Ubuntu Linux 安裝 Docker 步驟與使用教學](https://blog.gtwang.org/virtualization/ubuntu-linux-install-docker-tutorial/)
+* 書：Docker —— 從入門到實踐
+    * https://philipzheng.gitbooks.io/docker_practice/
 
 ## 安裝
 
