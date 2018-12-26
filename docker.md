@@ -47,3 +47,46 @@ dc2393700ec1        node:carbon         "/bin/bash"         8 minutes ago       
 
 $ docker commit dc2393 node/riscv  將該執行儲存 ...
 ```
+
+## History
+
+* riscv history -- 
+
+```
+495  git clone https://github.com/riscv/riscv-tools.git
+  496  which riscv64-unknown-elf-gcc
+  497  ln -s /usr/local/bin/riscv64gcc /usr/local/bin/riscv64-unknown-elf-gcc
+  498  ln -s /usr/local/bin/riscv64-unknown-elf-gcc /usr/local/bin/riscv64gcc
+  499  riscv64gcc
+  500  docker images
+  501  docker ps 
+  502  docker ps -l
+  503  docker login
+  504  docker commit bacbb ccc/riscv
+  505  docker tag cccriscv ccc/riscv
+  506  docker tag cccriscv ccckmit/ccc/riscv
+  507  docker tag bacbb ccc/riscv
+  508  docker tag e34bd ccc/riscv
+  509  docker push ccc/riscv
+  510  docker push ccckmit/ccc/riscv
+  511  docker push ccckmit/ccc/riscv
+  512  docker images
+  513  docker images
+  514  docker ps -l
+  515  docker rename 8a11d ccckmit/riscv
+  516  docker rename 8a11d cccriscv
+  517  docker images
+  518  docker ps -l
+  519  docker commit 10818 cccriscv
+  520  docker commit 8a11d cccriscv
+  521  docker images
+  522  docker push ccckmit/cccriscv
+  523  docker push ccckmit/cccriscv:latest
+  524  docker push cccriscv:latest
+  525  docker push ccckmit/cccriscv:latest
+  526  docker build -t ccckmit/cccriscv:latest .
+  527  docker tag 22c66 docker.io/ccckmit/cccriscv
+  528  docker push docker.io/ccckmit/cccriscv
+  529  history
+
+```
