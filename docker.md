@@ -1,8 +1,17 @@
 # docker 
 
+## 基本觀念
+
+* Image : 系統映像 (某個已儲存的版本）
+* Container : 容器 （某個執行中的版本）
+
+
+## 參考
+
 * 參考： [Ubuntu Linux 安裝 Docker 步驟與使用教學](https://blog.gtwang.org/virtualization/ubuntu-linux-install-docker-tutorial/)
 * 書：Docker —— 從入門到實踐
     * https://philipzheng.gitbooks.io/docker_practice/
+* [docker中如何删除image（镜像）](http://yaxin-cn.github.io/Docker/how-to-delete-a-docker-image.html)
 
 ## 安裝
 
