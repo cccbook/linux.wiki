@@ -7,7 +7,7 @@
 
 ## 指令列表
 
-* [全面易懂的Docker指令大全](https://joshhu.gitbooks.io/dockercommands/content/)
+* [電子書: 全面易懂的Docker指令大全](https://joshhu.gitbooks.io/dockercommands/content/) (超讚！）
     * [Container指令基礎](https://joshhu.gitbooks.io/dockercommands/content/Containers/ContainersBasic.html)
 
 
