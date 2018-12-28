@@ -5,6 +5,12 @@
 * Image : 系統映像 (某個已儲存的版本）
 * Container : 容器 （某個執行中的版本）
 
+## 指令列表
+
+* [全面易懂的Docker指令大全](https://joshhu.gitbooks.io/dockercommands/content/)
+    * [Container指令基礎](https://joshhu.gitbooks.io/dockercommands/content/Containers/ContainersBasic.html)
+
+
 
 ## 參考
 
@@ -97,5 +103,27 @@ $ docker commit dc2393 node/riscv  將該執行儲存 ...
   527  docker tag 22c66 docker.io/ccckmit/cccriscv
   528  docker push docker.io/ccckmit/cccriscv
   529  history
+
+```
+
+another
+
+```
+root@5fff36eeda8f:/home/c2riscv/example/01-hello# history
+
+   10  vim /home/.bashrc
+   11  source /home/.bashrc
+   13  ln -s riscv64-unknown-elf-gcc riscv64gcc
+
+   24  git clone https://github.com/cccbook/c2riscv.git
+   25  cd c2riscv/
+   26  ls
+   27  cd example
+
+   31  riscv64gcc hello.c -o hello.o
+   32  ./hello.o
+   33  spike pk hello.o
+   34  cat /home/.bashrc
+   35  history
 
 ```
