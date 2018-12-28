@@ -10,7 +10,10 @@
 * [電子書: 全面易懂的Docker指令大全](https://joshhu.gitbooks.io/dockercommands/content/) (超讚！）
     * [Container指令基礎](https://joshhu.gitbooks.io/dockercommands/content/Containers/ContainersBasic.html)
 
-
+```
+-t：attach時Container的螢幕會接到原來的螢幕上。
+-i：attach時鍵盤輸入會被Container接手
+```
 
 ## 參考
 
