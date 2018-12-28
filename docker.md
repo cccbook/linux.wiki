@@ -13,6 +13,8 @@
 ```
 -t：attach時Container的螢幕會接到原來的螢幕上。
 -i：attach時鍵盤輸入會被Container接手
+
+$ docker run -it --name test busybox
 ```
 
 ## 參考
