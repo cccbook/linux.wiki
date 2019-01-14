@@ -6,4 +6,5 @@
 * [VirtualBox](virtualBox)
 * [Docker](docker)
 * [虛擬主機](vps)
+* [核心源碼](kernel)
 
